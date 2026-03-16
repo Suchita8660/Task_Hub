@@ -1,17 +1,25 @@
-# mini_taskhub
+# taskhub
 
 A new Flutter project.
 
-## Getting Started
+## Setup
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
+## Supabase Setup
 
-A few resources to get you started if this is your first Flutter project:
+1 Create project
+2 Copy URL + Anon Key
+3 Create tasks table
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Hot Reload vs Hot Restart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Hot Reload
+
+1.Updates UI instantly
+2.Keeps app state
+
+Hot Restart
+
+1.Restarts app completely
+2.Clears state
