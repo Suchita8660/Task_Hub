@@ -8,9 +8,9 @@ flutter run
 
 ## Supabase Setup
 
-1 Create project
-2 Copy URL + Anon Key
-3 Create tasks table
+1. Create project
+2. Copy URL + Anon Key
+3. Create tasks table
 
 ## Hot Reload vs Hot Restart
 
